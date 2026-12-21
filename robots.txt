@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lh11m5.github.io/linda-shieh-website/sitemap.xml
